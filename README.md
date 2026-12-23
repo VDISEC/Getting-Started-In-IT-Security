@@ -1,7 +1,3 @@
-# Getting-Started-In-IT-Security
-This repository includes a list of steps, source links, and videos to help anyone who wants to get into IT Security or transition from another IT silo into IT Security.
-
-
 # Getting Started in IT Security
 
 There are many ways and paths to start an IT Security career. Below are some thoughts on what I have learned over the years.  These are a couple of paths and suggested reading and viewing that won’t break the bank and can set you on your path.  The security field, like many other IT fields, has different skill levels, technical abilities, and leadership requirements.  You can pursue Information Security degrees and programs in college, but in this new age, I think it can be better to have enough drive to pursue this career path on your own, with some courses, books, and videos.   If you have enough drive, a little money, and some time, you can get a more practical, applied education focused on IT security.  As more and more things go digital, more people’s lives are online, and more software is created, there will be a need for IT security professionals at all levels. It takes a team.
